@@ -6,7 +6,7 @@ import { Database, getDatabase } from 'firebase/database';
 const firebaseConfig = {
   apiKey:
     process.env.NEXT_PUBLIC_FIREBASE_API_KEY ||
-    'AIzaSyC3uQtGmdVQvmWWyt0KcvQJdqec3Rf3BeY',
+    'YOUR_API_KEY_HERE',
   authDomain:
     process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN ||
     'smart-invoice-reader-ba256.firebaseapp.com',
